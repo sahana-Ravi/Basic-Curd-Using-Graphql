@@ -165,3 +165,5 @@ This project demonstrates:
 - CRUD operations using GraphQL
 
 ---
+## Postman Link
+https://planetary-firefly-508379.postman.co/workspace/My-Workspace~98626206-4dd3-4cfa-8da2-8afe4becc025/collection/6a5907469dd7b62e3cce6885?action=share&creator=26153035
