@@ -1,0 +1,52 @@
+type Employee {
+    id: ID
+    name: String
+    salary: Float
+    department: Department
+}
+
+type Department {
+    id: ID
+    name: String
+}
+
+type Query {
+
+    getEmployees: [Employee]
+
+    getEmployee(id: ID!): Employee
+
+    getEmployeesByDepartment(departmentId: ID!): [Employee]
+
+    getDepartments: [Department]
+
+}
+
+type Mutation {
+
+    createEmployee(input: EmployeeInput): Employee
+
+    updateEmployee(id: ID!, input: EmployeeInput): Employee
+
+    deleteEmployee(id: ID!): String
+
+    createDepartment(input: DepartmentInput): Department
+
+}
+
+input EmployeeInput {
+
+    name: String
+
+    salary: Float
+
+    departmentId: ID
+
+}
+
+input DepartmentInput {
+
+    id: ID
+
+    name: String
+}
